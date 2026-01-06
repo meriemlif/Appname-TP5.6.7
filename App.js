@@ -45,10 +45,11 @@ export default function App() {
     );
   }
 
+  // ADD THE RETURN STATEMENT HERE
   return (
-    <ThemeProvider
+    <ThemeProvider>
       <AuthProvider>
-       <MainApp />
+        <MainApp />
       </AuthProvider>
     </ThemeProvider>
   );
